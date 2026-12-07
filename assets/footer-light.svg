@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 88" width="1200" height="88" role="img" aria-label="Thanks for stopping by — safe travels across the commits">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#0284c7" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#0d9488" stop-opacity="0.42"/>
+      <stop offset="78%" stop-color="#f43f5e" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="88" rx="14"/></clipPath>
+    <path id="horizon" d="M 40 72 Q 600 18 1160 72"/>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+      .p1 { animation: drift 7s linear infinite; }
+      .p2 { animation: drift 9.5s linear -2.8s infinite; }
+      .p3 { animation: drift 11s linear -6.2s infinite; }
+      .p4 { animation: drift 8.2s linear -4.4s infinite; }
+      @keyframes drift {
+        0%   { transform: translate(0px, 12px); opacity: 0; }
+        25%  { opacity: 0.85; }
+        80%  { opacity: 0.55; }
+        100% { transform: translate(16px, -38px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="88" fill="url(#bg)"/>
+    <use href="#horizon" fill="none" stroke="url(#arc)" stroke-width="1.2"/>
+    <circle r="2.6" fill="#0284c7">
+      <animateMotion dur="9s" repeatCount="indefinite">
+        <mpath href="#horizon"/>
+      </animateMotion>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0.9;0.9;0" keyTimes="0;0.1;0.9;1"/>
+    </circle>
+
+    <g>
+      <g transform="translate(130 66)"><circle class="p1" r="1.7" fill="#0284c7"/></g>
+      <g transform="translate(230 58)"><circle class="p2" r="1.5" fill="#0d9488"/></g>
+      <g transform="translate(330 50)"><circle class="p3" r="1.9" fill="#f43f5e"/></g>
+      <g transform="translate(460 44)"><circle class="p4" r="1.4" fill="#0ea5e9"/></g>
+      <g transform="translate(740 44)"><circle class="p2" r="1.5" fill="#0284c7"/></g>
+      <g transform="translate(860 50)"><circle class="p1" r="1.9" fill="#0d9488"/></g>
+      <g transform="translate(970 58)"><circle class="p4" r="1.6" fill="#f43f5e"/></g>
+      <g transform="translate(1070 66)"><circle class="p3" r="1.7" fill="#d97706"/></g>
+    </g>
+
+    <text x="600" y="42" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#1e293b">Thanks for stopping by · 旅途愉快，欢迎提 Issue 或一起折腾好玩的东西</text>
+    <text x="600" y="65" text-anchor="middle" class="mono" font-size="11.5" fill="#64748b" letter-spacing="1.4">SAFE TRAVELS ACROSS THE COMMITS  ·  @ELAINA-AGI</text>
+    <rect x="0.5" y="0.5" width="1199" height="87" rx="13.5" fill="none" stroke="#dbeafe"/>
+  </g>
+</svg>

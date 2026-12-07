@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Hi, I'm Elaina — Backend engineer, desktop toolmaker, anime &amp; music traveler">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b111c"/>
+      <stop offset="52%" stop-color="#0e1726"/>
+      <stop offset="100%" stop-color="#0b1f2e"/>
+    </linearGradient>
+
+    <radialGradient id="bloomCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bloomRose" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#f43f5e" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bloomTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+
+    <linearGradient id="ribbon1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="ribbon2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#fb7185" stop-opacity="0.28"/>
+      <stop offset="80%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <filter id="bokeh" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.16"/>
+    </pattern>
+
+    <radialGradient id="gridFade" cx="0.82" cy="0.48" r="0.58">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="280" fill="url(#gridFade)"/>
+    </mask>
+
+    <clipPath id="frame">
+      <rect width="1200" height="280" rx="16"/>
+    </clipPath>
+
+    <!-- Orbit paths for smooth particle motion -->
+    <path id="orbitA" d="M 832 140 A 140 52 -18 1 1 1112 140 A 140 52 -18 1 1 832 140"/>
+    <path id="orbitB" d="M 882 140 A 90 90 0 1 0 1062 140 A 90 90 0 1 0 882 140"/>
+    <path id="wavePath" d="M 0 250 C 260 222, 460 274, 720 242 C 920 218, 1060 248, 1200 226"/>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace; }
+
+      /* Status dot pulse */
+      .liveDot { animation: livePulse 2.8s ease-in-out infinite; }
+      @keyframes livePulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+
+      /* Bokeh slow float */
+      .bk1 { animation: bokehDriftA 14s ease-in-out infinite; }
+      .bk2 { animation: bokehDriftB 17s ease-in-out -5s infinite; }
+      .bk3 { animation: bokehDriftA 19s ease-in-out -10s infinite; }
+      @keyframes bokehDriftA {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.28; }
+        50% { transform: translate(18px, -22px); opacity: 0.62; }
+      }
+      @keyframes bokehDriftB {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.22; }
+        50% { transform: translate(-16px, -18px); opacity: 0.54; }
+      }
+
+      /* Rising light-mote particles (staggered so canvas is always alive) */
+      .riseA { animation: riseA 9.5s linear infinite; }
+      .riseB { animation: riseB 12s linear infinite; }
+      .riseC { animation: riseC 15s linear infinite; }
+      .d1 { animation-delay: -1.2s; }
+      .d2 { animation-delay: -3.4s; }
+      .d3 { animation-delay: -5.8s; }
+      .d4 { animation-delay: -7.9s; }
+      .d5 { animation-delay: -10.3s; }
+      .d6 { animation-delay: -2.6s; }
+      .d7 { animation-delay: -6.7s; }
+      .d8 { animation-delay: -11.8s; }
+
+      @keyframes riseA {
+        0%   { transform: translate(0px, 28px); opacity: 0; }
+        18%  { opacity: 0.9; }
+        75%  { opacity: 0.7; }
+        100% { transform: translate(26px, -84px); opacity: 0; }
+      }
+      @keyframes riseB {
+        0%   { transform: translate(0px, 34px); opacity: 0; }
+        22%  { opacity: 0.78; }
+        78%  { opacity: 0.55; }
+        100% { transform: translate(-18px, -96px); opacity: 0; }
+      }
+      @keyframes riseC {
+        0%   { transform: translate(0px, 24px); opacity: 0; }
+        25%  { opacity: 0.68; }
+        80%  { opacity: 0.48; }
+        100% { transform: translate(34px, -74px); opacity: 0; }
+      }
+
+      /* Sparkle twinkle */
+      .tw1 { animation: tw 3.4s ease-in-out infinite; }
+      .tw2 { animation: tw 4.6s ease-in-out -1.4s infinite; }
+      .tw3 { animation: tw 5.8s ease-in-out -2.9s infinite; }
+      @keyframes tw {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 1; }
+      }
+
+      /* Constellation subtle breath */
+      .net { animation: netBreath 6.5s ease-in-out infinite; }
+      @keyframes netBreath {
+        0%, 100% { stroke-opacity: 0.12; }
+        50% { stroke-opacity: 0.28; }
+      }
+
+      /* Dashed orbital drift */
+      .dashOrbit { animation: dashMove 26s linear infinite; }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 240; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Base canvas -->
+    <rect width="1200" height="280" fill="url(#bg)"/>
+
+    <!-- Ambient blooms -->
+    <circle cx="940" cy="118" r="320" fill="url(#bloomCyan)"/>
+    <circle cx="1070" cy="240" r="220" fill="url(#bloomRose)"/>
+    <circle cx="140" cy="36" r="240" fill="url(#bloomTeal)"/>
+
+    <!-- Subtle architectural dot matrix -->
+    <rect width="1200" height="280" fill="url(#dotGrid)" mask="url(#gridMask)"/>
+
+    <!-- Sweeping ribbon waves -->
+    <use href="#wavePath" fill="none" stroke="url(#ribbon1)" stroke-width="1.3"/>
+    <path d="M 0 264 C 290 240, 520 282, 790 250 C 970 228, 1090 258, 1200 242" fill="none" stroke="url(#ribbon2)" stroke-width="1"/>
+    <!-- Gliding light bead along wave -->
+    <circle r="2.8" fill="#7dd3fc" filter="url(#softGlow)">
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#wavePath"/>
+      </animateMotion>
+      <animate attributeName="opacity" dur="11s" repeatCount="indefinite" values="0;0.9;0.9;0" keyTimes="0;0.12;0.88;1"/>
+    </circle>
+
+    <!-- LAYER 1: Far soft bokeh orbs -->
+    <g filter="url(#bokeh)">
+      <g transform="translate(650 86)"><circle class="bk1" r="11" fill="#38bdf8"/></g>
+      <g transform="translate(810 212)"><circle class="bk2" r="14" fill="#2dd4bf"/></g>
+      <g transform="translate(1088 74)"><circle class="bk3" r="10" fill="#fb7185"/></g>
+      <g transform="translate(945 232)"><circle class="bk1" r="9" fill="#38bdf8"/></g>
+      <g transform="translate(510 218)"><circle class="bk2" r="8" fill="#fbbf24"/></g>
+      <g transform="translate(1136 184)"><circle class="bk3" r="12" fill="#2dd4bf"/></g>
+    </g>
+
+    <!-- RIGHT SCULPTURE: Celestial Astrolabe & Constellation -->
+    <g>
+      <!-- Constellation network -->
+      <g class="net" stroke="#7dd3fc" stroke-width="0.9">
+        <line x1="786" y1="68" x2="868" y2="96"/>
+        <line x1="868" y1="96" x2="972" y2="140"/>
+        <line x1="972" y1="140" x2="1068" y2="82"/>
+        <line x1="1068" y1="82" x2="1128" y2="128"/>
+        <line x1="972" y1="140" x2="1044" y2="206"/>
+        <line x1="868" y1="96" x2="848" y2="196"/>
+        <line x1="848" y1="196" x2="972" y2="140"/>
+      </g>
+
+      <!-- Concentric geometric rings -->
+      <circle cx="972" cy="140" r="90" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="972" cy="140" r="62" fill="none" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 7" class="dashOrbit"/>
+      <circle cx="972" cy="140" r="118" fill="none" stroke="#94a3b8" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="1 9"/>
+
+      <!-- Tilted primary orbit -->
+      <use href="#orbitA" fill="none" stroke="url(#orbitStroke)" stroke-width="1.25"/>
+
+      <!-- Crosshair micro-ticks -->
+      <g stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1">
+        <line x1="972" y1="36" x2="972" y2="46"/>
+        <line x1="972" y1="234" x2="972" y2="244"/>
+        <line x1="868" y1="140" x2="878" y2="140"/>
+        <line x1="1066" y1="140" x2="1076" y2="140"/>
+      </g>
+
+      <!-- Central prism diamond core -->
+      <g transform="translate(972 140)" filter="url(#softGlow)">
+        <circle r="14" fill="#38bdf8" fill-opacity="0.14"/>
+        <path d="M 0 -16 L 4.5 -4.5 L 16 0 L 4.5 4.5 L 0 16 L -4.5 4.5 L -16 0 L -4.5 -4.5 Z" fill="#e0f2fe"/>
+        <circle r="3" fill="#22d3ee"/>
+      </g>
+
+      <!-- Orbiting glowing particles -->
+      <circle r="4.2" fill="#38bdf8" filter="url(#softGlow)">
+        <animateMotion dur="9s" repeatCount="indefinite">
+          <mpath href="#orbitA"/>
+        </animateMotion>
+      </circle>
+      <circle r="3.2" fill="#fb7185" filter="url(#softGlow)">
+        <animateMotion dur="14s" repeatCount="indefinite" begin="-4s">
+          <mpath href="#orbitB"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.2" fill="#5eead4" filter="url(#softGlow)">
+        <animateMotion dur="9s" repeatCount="indefinite" begin="-4.5s">
+          <mpath href="#orbitA"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Constellation anchor nodes -->
+      <circle cx="786" cy="68" r="2.2" fill="#7dd3fc" class="tw1"/>
+      <circle cx="868" cy="96" r="2.6" fill="#5eead4" class="tw2"/>
+      <circle cx="1068" cy="82" r="2.6" fill="#fb7185" class="tw1"/>
+      <circle cx="1128" cy="128" r="2" fill="#bae6fd" class="tw3"/>
+      <circle cx="1044" cy="206" r="2.4" fill="#fbbf24" class="tw2"/>
+      <circle cx="848" cy="196" r="2" fill="#7dd3fc" class="tw3"/>
+    </g>
+
+    <!-- LAYER 2: Mid drifting light-mote particles -->
+    <g filter="url(#softGlow)">
+      <g transform="translate(560 220)"><circle class="riseA d1" r="2.1" fill="#38bdf8"/></g>
+      <g transform="translate(615 168)"><circle class="riseB d3" r="1.6" fill="#5eead4"/></g>
+      <g transform="translate(682 238)"><circle class="riseC d2" r="2.3" fill="#fb7185"/></g>
+      <g transform="translate(734 150)"><circle class="riseA d4" r="1.5" fill="#bae6fd"/></g>
+      <g transform="translate(778 244)"><circle class="riseB d6" r="2.0" fill="#38bdf8"/></g>
+      <g transform="translate(824 128)"><circle class="riseC d5" r="1.7" fill="#fbbf24"/></g>
+      <g transform="translate(876 232)"><circle class="riseA d7" r="2.4" fill="#2dd4bf"/></g>
+      <g transform="translate(918 190)"><circle class="riseB d1" r="1.4" fill="#e0f2fe"/></g>
+      <g transform="translate(966 248)"><circle class="riseC d3" r="2.0" fill="#fb7185"/></g>
+      <g transform="translate(1018 164)"><circle class="riseA d6" r="1.8" fill="#38bdf8"/></g>
+      <g transform="translate(1058 238)"><circle class="riseB d8" r="2.2" fill="#5eead4"/></g>
+      <g transform="translate(1106 196)"><circle class="riseC d4" r="1.6" fill="#bae6fd"/></g>
+      <g transform="translate(1148 242)"><circle class="riseA d2" r="2.1" fill="#fb7185"/></g>
+      <g transform="translate(1168 122)"><circle class="riseB d5" r="1.5" fill="#38bdf8"/></g>
+      <g transform="translate(465 246)"><circle class="riseC d7" r="1.6" fill="#38bdf8"/></g>
+      <g transform="translate(382 252)"><circle class="riseA d5" r="1.4" fill="#2dd4bf"/></g>
+      <g transform="translate(260 256)"><circle class="riseB d2" r="1.3" fill="#7dd3fc"/></g>
+      <g transform="translate(92 248)"><circle class="riseC d6" r="1.5" fill="#fb7185"/></g>
+      <g transform="translate(712 96)"><circle class="riseA d8" r="1.4" fill="#5eead4"/></g>
+      <g transform="translate(994 94)"><circle class="riseB d4" r="1.8" fill="#fbbf24"/></g>
+      <g transform="translate(1086 146)"><circle class="riseA d3" r="1.5" fill="#e0f2fe"/></g>
+      <g transform="translate(642 124)"><circle class="riseC d1" r="1.4" fill="#7dd3fc"/></g>
+    </g>
+
+    <!-- LAYER 3: Foreground 4-point sparkles -->
+    <g>
+      <path class="tw1" d="M 754 114 l 2.2 6.6 6.6 2.2 -6.6 2.2 -2.2 6.6 -2.2 -6.6 -6.6 -2.2 6.6 -2.2 Z" fill="#bae6fd"/>
+      <path class="tw2" d="M 1112 66 l 2.4 7.2 7.2 2.4 -7.2 2.4 -2.4 7.2 -2.4 -7.2 -7.2 -2.4 7.2 -2.4 Z" fill="#fda4af"/>
+      <path class="tw3" d="M 888 52 l 1.8 5.4 5.4 1.8 -5.4 1.8 -1.8 5.4 -1.8 -5.4 -5.4 -1.8 5.4 -1.8 Z" fill="#5eead4"/>
+      <path class="tw2" d="M 692 192 l 1.6 4.8 4.8 1.6 -4.8 1.6 -1.6 4.8 -1.6 -4.8 -4.8 -1.6 4.8 -1.6 Z" fill="#fde68a"/>
+      <path class="tw1" d="M 1148 214 l 1.8 5.4 5.4 1.8 -5.4 1.8 -1.8 5.4 -1.8 -5.4 -5.4 -1.8 5.4 -1.8 Z" fill="#7dd3fc"/>
+    </g>
+
+    <!-- LEFT EDITORIAL CONTENT -->
+    <g>
+      <!-- Status badge -->
+      <rect x="64" y="42" width="356" height="28" rx="14" fill="#0f2035" fill-opacity="0.82" stroke="#1e3a54" stroke-width="1"/>
+      <circle class="liveDot" cx="82" cy="56" r="4" fill="#2dd4bf" filter="url(#softGlow)"/>
+      <text x="96" y="60.5" class="mono" font-size="12" fill="#94a3b8" letter-spacing="1.2">@ELAINA-AGI  ·  ANIME · MUSIC · CODE</text>
+
+      <!-- Headline -->
+      <text x="64" y="136" class="sans" font-size="56" font-weight="300" fill="#cbd5e1" letter-spacing="-1">Hi, I'm <tspan font-weight="700" fill="url(#nameGrad)">Elaina</tspan></text>
+      <text x="422" y="134" class="sans" font-size="15" fill="#64748b" letter-spacing="1.5">— 旅するコードと物語</text>
+
+      <!-- Subtitle -->
+      <text x="66" y="176" class="sans" font-size="16.5" fill="#94a3b8">写后端、造桌面小工具，也折腾 AI Agent —— 在番剧和 BGM 里把日常痛点写成代码。</text>
+
+      <!-- Accent rule -->
+      <line x1="66" y1="204" x2="112" y2="204" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+      <line x1="120" y1="204" x2="132" y2="204" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Tech coordinates strip -->
+      <text x="66" y="232" class="mono" font-size="12.5" fill="#7dd3fc" fill-opacity="0.88" letter-spacing="1.4">JAVA · RUST · TYPESCRIPT · PYTHON · C#</text>
+      <text x="476" y="232" class="mono" font-size="11.5" fill="#475569" letter-spacing="1">CHINA  /  UTC+8</text>
+    </g>
+
+    <!-- Crisp frame hairline -->
+    <rect x="0.5" y="0.5" width="1199" height="279" rx="15.5" fill="none" stroke="#1e293b"/>
+  </g>
+</svg>
