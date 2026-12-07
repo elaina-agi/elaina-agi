@@ -26,8 +26,8 @@
     <circle cx="54" cy="26" r="6" fill="#475569"/>
     <circle cx="76" cy="26" r="6" fill="#475569"/>
     <text x="108" y="31" class="mono" font-size="14" fill="#94a3b8">dsh-plugin-update-doctor · Windows x64 · npm</text>
-    <rect x="972" y="13" width="146" height="26" rx="13" fill="#12313b" stroke="#2dd4bf" stroke-opacity="0.45"/>
-    <text x="1045" y="30" text-anchor="middle" class="mono" font-size="12.5" fill="#5eead4">npm · MIT · 18★</text>
+    <rect x="1008" y="13" width="110" height="26" rx="13" fill="#12313b" stroke="#2dd4bf" stroke-opacity="0.45"/>
+    <text x="1063" y="30" text-anchor="middle" class="mono" font-size="12.5" fill="#5eead4">npm · MIT</text>
 
     <!-- 3-step pipeline cards -->
     <!-- Step 1 -->
