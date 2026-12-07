@@ -16,17 +16,11 @@
   <a href="https://github.com/elaina-agi?tab=repositories"><b>All Repos</b></a>
 </p>
 
-<!--
-  预览分支直接读取本地生成的真实快照，确保开箱即看无裂图；
-  若合并到 main 分支，触发 profile-assets.yml 后可将下方路径切换为自动每日更新的 output 分支：
-  dark:  https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pacman-contribution-graph-dark.svg
-  light: https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pacman-contribution-graph.svg
--->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/pacman-light.svg" />
-    <img src="assets/pacman-light.svg" width="100%" alt="Pac-Man eating my GitHub contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pacman-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man eating my GitHub contribution graph" />
   </picture>
 </p>
 
@@ -93,16 +87,11 @@
 
 ### Contribution Pulse · 近 30 天代码心电图
 
-<!--
-  预览分支读取本地生成的真实快照；合入 main 后可切换为 output 分支自动每日刷新：
-  dark:  https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pulse-dark.svg
-  light: https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pulse-light.svg
--->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/pulse-light.svg" />
-    <img src="assets/pulse-light.svg" width="100%" alt="Contribution pulse: my GitHub activity over the last 30 days drawn as an ECG trace" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pulse-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pulse-light.svg" />
+    <img src="https://raw.githubusercontent.com/elaina-agi/elaina-agi/output/pulse-light.svg" width="100%" alt="Contribution pulse: my GitHub activity over the last 30 days drawn as an ECG trace" />
   </picture>
 </p>
 
