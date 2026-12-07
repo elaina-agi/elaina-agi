@@ -1,7 +1,7 @@
 name: Generate profile assets
 
-# Generates the arcade Pac-Man contribution graph (light + dark SVGs)
-# and publishes them to the `output` branch so `main` stays clean.
+# Generates the arcade Pac-Man contribution graph and 30-day ECG pulse
+# (both light + dark SVGs) and publishes them to the `output` branch.
 on:
   schedule:
     - cron: '43 22 * * *'   # 06:43 Beijing time, daily
@@ -21,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate Pac-Man contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
@@ -28,6 +30,12 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           games: 'pacman'
           player_style: 'opportunistic'
+
+      - name: Draw contribution pulse (dark & light)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PULSE_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/pulse.py
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
