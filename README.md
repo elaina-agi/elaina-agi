@@ -26,7 +26,7 @@
 
 ---
 
-### Selected Projects · 代表项目
+### Selected Projects 
 
 <table>
   <tr>
@@ -85,7 +85,7 @@
 
 ---
 
-### Contribution Pulse · 近 30 天代码心电图
+### Contribution Pulse
 
 <p align="center">
   <picture>
@@ -97,9 +97,8 @@
 
 ---
 
-### Open Source · 开源贡献
+### Open Source
 
-日常在用的工具遇到 Bug 时，我更倾向直接修完提上游：
 
 | 仓库                                                                        | 已合入贡献                                                                                                                                                                                       |
 | :-------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -109,10 +108,10 @@
 
 ---
 
-### Tech Stack · 技术栈
+### Tech Stack
 
-| 方向                    | 常用工具与语言                                                                                                                                                                                                                                                                                                                                             |
-| :---------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 方向                    | 常用工具与语言                                                                                                                                                                                                                                                                                                                                                                     |
+| :---------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Backend & Data**      | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cpostgres%2Cmysql%2Credis%2Crabbitmq&theme=dark" /><img src="https://skillicons.dev/icons?i=java%2Cspring%2Cpython%2Cpostgres%2Cmysql%2Credis%2Crabbitmq&theme=light" height="32" alt="Java, Spring, Python, PostgreSQL, MySQL, Redis, RabbitMQ" /></picture> |
 | **Desktop & Systems**   | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Ccs%2Cdotnet%2Cpowershell%2Cdocker%2Clinux%2Cnginx&theme=dark" /><img src="https://skillicons.dev/icons?i=rust%2Ccs%2Cdotnet%2Cpowershell%2Cdocker%2Clinux%2Cnginx&theme=light" height="32" alt="Rust, C#, .NET, PowerShell, Docker, Linux, Nginx" /></picture>                 |
 | **Frontend & Workflow** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cvue%2Castro%2Csvelte%2Cvite%2Cgithubactions&theme=dark" /><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cvue%2Castro%2Csvelte%2Cvite%2Cgithubactions&theme=light" height="32" alt="TypeScript, JavaScript, Vue, Astro, Svelte, Vite, GitHub Actions" /></picture>       |
